@@ -11,7 +11,7 @@ const projects = [
       "Full-stack Kanban task manager with secure auth and paid plans, built on Supabase with row-level security policies.",
     live: "hunotask.online",
     github: "github.com/Althalost/HUNO-Task",
-    image: "/projects/HunoTaskGif.gif",
+    image: "projects/HunoTaskGif.gif",
   },
   {
     file: "huno-ecommerce.config.js",
@@ -22,7 +22,7 @@ const projects = [
       "Front-end for an urban fashion store with global cart state and a headless CMS driving the product catalog.",
     live: null,
     github: "github.com/Althalost/Huno-Ecommerce",
-    image: "/projects/HunoEcommerce.jpeg",
+    image: "projects/HunoEcommerce.jpeg",
   },
 ];
 
