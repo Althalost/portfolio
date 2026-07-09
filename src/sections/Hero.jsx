@@ -78,7 +78,7 @@ export function Hero() {
               </Button>
               <AnimatedButton
                 onClick={() =>
-                  window.open("/Pablo_Lopez_CV_FullStack_Online.pdf", "_blank")
+                  window.open("Pablo_Lopez_CV_FullStack_Online.pdf", "_blank")
                 }
               >
                 <span>Get Resume</span>
