@@ -11,7 +11,7 @@ const projects = [
       "Tool that turns diagonal + aspect ratio into real-world dimensions and draws screens to scale, side by side or overlapped, so you can actually see the difference before buying.",
     live: "screendiff-amber.vercel.app",
     github: "github.com/Althalost/screendiff",
-    image: "projects/ScreenDiffCompare.png",
+    image: "projects/ScreenDiff.gif",
   },
   {
     file: "hunotask.config.js",
