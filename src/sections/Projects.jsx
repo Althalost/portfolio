@@ -3,6 +3,17 @@ import { GithubIcon, ExternalLinkIcon } from "../components/Icons";
 
 const projects = [
   {
+    file: "screendiff.config.ts",
+    name: "ScreenDiff Compare",
+    type: "Screen Size Visualizer",
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Vitest"],
+    description:
+      "Tool that turns diagonal + aspect ratio into real-world dimensions and draws screens to scale, side by side or overlapped, so you can actually see the difference before buying.",
+    live: "screendiff-amber.vercel.app",
+    github: "github.com/Althalost/screendiff",
+    image: "projects/ScreenDiffCompare.png",
+  },
+  {
     file: "hunotask.config.js",
     name: "Hunotask",
     type: "Agile Task Manager",
